@@ -28,13 +28,6 @@ VScode will work without issue after removing GNOME, but I figured I would add a
 
 I rarely use a GUI, so I picked XFCE.
 
-### Remove GDM:
-```
-sudo dnf remove gdm -y
-sudo dnf remove xdg-desktop-portal-gtk -y
-sudo dnf remove xdg-desktop-portal -y
-sudo init 6
-```
 ### (Optional) Install XFCE and LightDM:
 ```
 sudo dnf install epel-release -y
@@ -43,6 +36,12 @@ sudo dnf groupinstall xfce-desktop -y
 sudo dnf install lightdm -y
 sudo systemctl enable lightdm -y
 sudo systemctl start lightdm -y
+```
+### Remove GDM:
+```
+sudo dnf remove gdm -y
+sudo dnf remove xdg-desktop-portal-gtk -y
+sudo dnf remove xdg-desktop-portal -y
 ```
 
 I hope this helps someone else :)
